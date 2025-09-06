@@ -3,3 +3,7 @@ void agregarLibro(Libro *libros, int *numLibros, Libro Nuevo) {
  libros[*numlibros] = nuevo;
  (*numlibros)++;
 }
+// Validacion de campos obligatorios
+int validarLibro(Libro libro) {
+ return strlen(libro.titulo) > 0 && strlen(libro.autor) > 0;
+}
