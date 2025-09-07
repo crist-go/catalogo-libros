@@ -13,6 +13,6 @@ void registrarLibroSeguro(Libro *libros, int *numLibros. Libro nuevo) {
          return;
      }
      agregarLibro(libros, numLibros, nuevo);
-}
+    }
 // Este modulo permite registrar libros en una biblioteca tecnica.
 // Incluye estructura de datos, validacion y manejo de errores.
